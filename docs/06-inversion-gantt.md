@@ -5,7 +5,7 @@ All figures `[PROPUESTA]` in GBP, pending Chris approval and discovery baseline.
 ## Investment by axis
 Pilot 10 weeks **£3,950** = E1 Website+menu+direct ordering £1,600 + E2 Google/reviews £700 + E3 Social/content £750 + E4 CRM/birthday/funnel £900. Value stack £9,800 (£3,500+£1,200+£1,800+£1,500+bonuses £800/£400/£600).
 Payments 40/30/30: £1,580 start / £1,185 week 3 when menu+booking+direct order are live (verifiable) / £1,185 week 10 KPI report.
-Post-pilot management £495/month = content £225 + ads management £150 + listings/reviews £120. Year 1: £3,950 + £495×9 = **£8,405**. Ad spend separate £250/month from week 5, paid direct to platform.
+Post-pilot operation: **US$2,000/month** for all 4 services, billed in USD. Year 1: £3,950 pilot + US$2,000×9 post-pilot (currencies kept separate). Ad spend separate £250/month from week 7, paid direct to platform.
 Guarantee `[PROPUESTA]`: launch in 21 days from access+confirmed prices or balance not due; 60-day cover working free until tracked direct savings + own bookings cover the pilot. Baseline at S0 is mandatory.
 
 ## Gantt (deliverables by week)
